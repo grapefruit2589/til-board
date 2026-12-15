@@ -28,6 +28,7 @@
 7. 비밀키(secret, service_role)는 코드·저장소·채팅 어디에도 넣지 않는다. `.env.local`은 커밋하지 않는다.
 8. 보안 검사를 끄는 방식의 해결책은 쓰지 않는다.
 9. 커밋, 푸시, 배포는 사용자가 요청할 때만 한다.
+10. 푸시 전에는 `predeploy-check` 스킬(`.claude/skills/predeploy-check/SKILL.md`)로 점검하고 결과를 보고한다.
 
 ## 코딩 컨벤션
 - TypeScript strict, 함수형 컴포넌트, 파일당 컴포넌트 하나
